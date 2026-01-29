@@ -123,7 +123,7 @@ npm run dev
 
 The frontend will be running at: **http://localhost:3000**
 
-## 🎯 Usage
+##  Usage
 
 ### 1. Register a New Account
 1. Go to http://localhost:3000
